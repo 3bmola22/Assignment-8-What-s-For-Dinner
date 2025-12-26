@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap"
+      rel="stylesheet"
+    />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>What's For Dinne</title>
+    <link rel="stylesheet" href="css/all.min.css" />
+    <link rel="stylesheet" href="css/bootstrap.min.css" />
+
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+
+  <body>
+    <nav class="navbar navbar-expand-lg bg-light p-3">
+      <div class="container nana">
+        <div class="d-flex align-items-center gap-2">
+          <i
+            class="fa-solid fa-utensils fa-width-auto bg p-3 rounded-circle text-light"
+          ></i>
+          <div>
+            <p class="m-0">What's For Dinner</p>
+            <p class="m-0">Your daily meal inspiration</p>
+          </div>
+        </div>
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarSupportedContent"
+          aria-controls="navbarSupportedContent"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarSupportedContent">
+          <ul class="navbar-nav me-auto mb-2 mb-lg-0"></ul>
+          <div class="d-flex gap-3 align-items-center">
+            <i class="fa-solid fa-bookmark text-dark fs-6"></i>
+            <i class="fa-solid fa-clock-rotate-left text-dark fs-6"></i>
+            <i class="fa-solid fa-gear text-dark fs-6"></i>
+            <div class="w">
+              <img
+                src="images/avatar-3.jpg"
+                width="100%"
+                class="border-2 border border-warning rounded-circle w-100"
+                alt=""
+              />
+            </div>
+          </div>
+        </div>
+      </div>
+    </nav>
+
+    <div
+      class="bg-secondary p-3 p-md-5 d-flex align-items-center justify-content-center min-vh-100"
+      id="row"
+    ></div>
+
+    <!-- <div class="card shadow-lg border-0 rounded-4 overflow-hidden">
+      <div class="row g-0">
+        <div class="col-lg-5">
+          <div class="inner h-100 position-relative">
+            <img
+              id="imgg"
+              src="${list[rundom].image}"
+              class="w-100 h-100 object-fit-cover recipe-image"
+              alt="${list[rundom].nam}"
+            />
+            <div
+              class="position-absolute top-0 start-0 py-2 px-3 bg-white rounded-pill mt-3 ms-3"
+            >
+              <i class="fa fa-star text-warning"></i> 4.8
+              <span class="text-muted">(356 reviews)</span>
+            </div>
+            <div
+              class="position-absolute bottom-0 start-0 w80 m-auto py-2 mb-3 rounded-3 end-0 bg-white d-flex justify-content-around"
+            >
+              <div class="text-center">
+                <i class="fa-solid fa-clock text-danger fs-4 py-1"></i>
+                <p class="m-0 text-muted">Prep Time</p>
+                <p class="m-0">10 min</p>
+              </div>
+              <div class="text-center mx-2">
+                <i class="fa-solid fa-fire-burner text-danger fs-4 py-1"></i>
+                <p class="m-0 text-muted">Cook Time</p>
+                <p class="m-0">15 min</p>
+              </div>
+              <div class="text-center mx-2">
+                <i class="fa-solid fa-users-line text-primary fs-4 py-1"></i>
+                <p class="m-0 text-muted">Servings</p>
+                <p class="m-0">2 People</p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-7">
+          <div class="p-4 p-lg-5 scrollable-content overflow-y-auto">
+            <div class="d-flex gap-2 align-items-center mb-3">
+              <span
+                id="difficultyy"
+                class="px-3 py-1 rounded-pill bg-secondary-subtle text-success small fw-semibold"
+                >${list[rundom].difficulty}</span
+              >
+              <span
+                id="categoryy"
+                class="px-3 py-1 rounded-pill bg-primary-subtle text-primary small fw-semibold"
+                >${list[rundom].category}</span
+              >
+            </div>
+            <div class="d-flex justify-content-between align-items-start mb-3">
+              <h1 id="namee" class="fw-bold display-5">Margherita Pizza</h1>
+              <div class="d-flex gap-2">
+                <button
+                  class="btn btn-light rounded-circle shadow-sm btn-circle"
+                >
+                  <i class="fa-solid fa-bookmark"></i>
+                </button>
+                <button
+                  class="btn btn-light rounded-circle shadow-sm btn-circle"
+                >
+                  <i class="fa-solid fa-share-alt"></i>
+                </button>
+              </div>
+            </div>
+            <p id="descriptionn" class="text-muted fs-5 mb-4">
+              ${list[rundom].category} ${list[rundom.description]}
+            </p>
+            <div
+              class="p-3 rounded-3 border-start border-5 border-danger ps-4 mb-4 d-flex gap-2 align-items-center"
+            >
+              <i class="fa-solid fa-triangle-exclamation"></i>
+              <div>
+                <p class="m-0">Extended Preparation Time</p>
+                <p id="warningg" class="m-0">
+                  This recipe requires more than 45 minutes to prepare. Plan
+                  accordingly!
+                </p>
+              </div>
+            </div>
+            <ul class="nav nav-pills mb-4" id="pills-tab" role="tablist">
+              <li class="nav-item">
+                <button
+                  class="nav-link active rounded-0"
+                  data-bs-toggle="pill"
+                  data-bs-target="#ingredients"
+                >
+                  <i class="fa-solid fa-list-check"></i> Ingredients
+                </button>
+              </li>
+              <li class="nav-item">
+                <button
+                  class="nav-link rounded-0"
+                  data-bs-toggle="pill"
+                  data-bs-target="#instructions"
+                >
+                  <i class="fa-solid fa-book-open"></i> Instructions
+                </button>
+              </li>
+              <li class="nav-item">
+                <button
+                  class="nav-link rounded-0"
+                  data-bs-toggle="pill"
+                  data-bs-target="#nutrition"
+                >
+                  <i class="fa-solid fa-chart-pie"></i> Nutrition
+                </button>
+              </li>
+              <li class="nav-item">
+                <button
+                  class="nav-link rounded-0"
+                  data-bs-toggle="pill"
+                  data-bs-target="#tips"
+                >
+                  <i class="fa-solid fa-lightbulb"></i> Chef's Tips
+                </button>
+              </li>
+            </ul>
+            <div class="tab-content">
+              <div class="tab-pane fade show active" id="ingredients">
+                <div class="bg-secondary rounded-3 p-4">
+                  <div class="d-flex align-items-center gap-3 mb-3">
+                    <div
+                      class="bg pNumber text-white rounded-circle d-flex align-items-center justify-content-center"
+                    >
+                      1
+                    </div>
+                    <p class="mb-0">300g strong bread flour</p>
+                  </div>
+                  <div class="d-flex align-items-center gap-3 mb-3">
+                    <div
+                      class="bg text-white pNumber rounded-circle d-flex align-items-center justify-content-center"
+                    >
+                      2
+                    </div>
+                    <p class="mb-0">200g crushed tomatoes</p>
+                  </div>
+                  <div class="d-flex align-items-center gap-3 mb-3">
+                    <div
+                      class="bg text-white pNumber rounded-circle d-flex align-items-center justify-content-center"
+                    >
+                      3
+                    </div>
+                    <p class="mb-0">250g fresh mozzarella</p>
+                  </div>
+                  <div class="d-flex align-items-center gap-3 mb-3">
+                    <div
+                      class="bg text-white pNumber rounded-circle d-flex align-items-center justify-content-center"
+                    >
+                      4
+                    </div>
+                    <p class="mb-0">Fresh basil leaves</p>
+                  </div>
+                </div>
+              </div>
+              <div class="tab-pane fade" id="instructions">
+                <div class="bg-secondary rounded-3 p-4">
+                  <div class="d-flex align-items-center gap-3 mb-3">
+                    <div
+                      class="bg pNumber2 text-white rounded-3 d-flex align-items-center justify-content-center"
+                    >
+                      1
+                    </div>
+                    <p class="mb-0">Preheat oven to 250°C</p>
+                  </div>
+                  <div class="d-flex align-items-center gap-3 mb-3">
+                    <div
+                      class="bg text-white pNumber2 rounded-3 d-flex align-items-center justify-content-center"
+                    >
+                      2
+                    </div>
+                    <p class="mb-0">Roll out the dough and add toppings</p>
+                  </div>
+                </div>
+              </div>
+              <div class="tab-pane fade" id="nutrition">
+                <div class="container">
+                  <div class="row">
+                    <div class="col-6">
+                      <div
+                        class="d-flex justify-content-between bg-body-tertiary p-3 rounded-2 align-items-center"
+                      >
+                        <div>
+                          <i
+                            class="fa-solid fa-fire fa-width-auto bg-warning-subtle p-2 rounded-2"
+                            style="color: #ff0000"
+                          ></i>
+                          Calories
+                        </div>
+                        <p id="calories" class="m-0">580 kcal</p>
+                      </div>
+                    </div>
+                    <div class="col-6">
+                      <div
+                        class="d-flex justify-content-between bg-body-tertiary p-3 rounded-2 align-items-center"
+                      >
+                        <div>
+                          <i
+                            class="fa-solid fa-dumbbell fa-width-auto bg-warning-subtle p-2 rounded-2 text-primary"
+                          ></i>
+                          Protein
+                        </div>
+                        <p id="protein" class="m-0">24g</p>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="tab-pane fade" id="tips">
+                <div
+                  class="bg-secondary border-2 border-start border-warning rounded-2 p-3 my-3"
+                >
+                  <i class="fa fa-check-circle" aria-hidden="true"></i> Use a
+                  pizza stone for crispier crust
+                </div>
+                <div
+                  class="bg-secondary border-2 border-start border-warning rounded-2 p-3 my-3"
+                >
+                  <i class="fa fa-check-circle" aria-hidden="true"></i> Add
+                  basil after baking
+                </div>
+              </div>
+            </div>
+            <button class="btn btn-danger mt-3" onclick="display()">
+              <i class="fa-solid fa-repeat"></i> Try Another Recipe
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+    `; -->
+
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+      crossorigin="anonymous"
+    ></script>
+
+    <script src="js/index.js"></script>
+  </body>
+</html>
